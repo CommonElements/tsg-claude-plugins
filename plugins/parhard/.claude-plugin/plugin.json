@@ -1,11 +1,10 @@
 {
   "name": "parhard",
   "displayName": "ParHard",
-  "version": "0.2.0",
-  "description": "Look up US golf courses with sourced facts, and (Plus, with your consent) your own rounds and stats, through the ParHard MCP server.",
+  "version": "0.2.1",
+  "description": "Find U.S. golf courses and plan outings with sourced course facts. With ParHard Plus and your permission, review your own scorecards and scoring trends.",
   "author": {
-    "name": "ParHard",
-    "url": "https://parhard.com"
+    "name": "ParHard"
   },
   "homepage": "https://parhard.com/developers/mcp",
   "license": "MIT",
@@ -15,8 +14,9 @@
     "mcp"
   ],
   "documentationUrl": "https://parhard.com/developers/mcp",
-  "supportUrl": "mailto:support@parhard.com",
+  "supportUrl": "https://parhard.com/developers/mcp",
   "privacyPolicyUrl": "https://parhard.com/privacy",
   "termsOfServiceUrl": "https://parhard.com/terms",
-  "repository": "https://github.com/CommonElements/tsg-claude-plugins"
+  "repository": "https://github.com/CommonElements/tsg-claude-plugins",
+  "icon": "./assets/parhard.png"
 }
