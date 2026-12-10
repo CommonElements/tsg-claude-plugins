@@ -2,7 +2,7 @@
 
 Monitor public web sources from Claude Code with [SourceFinch](https://sourcefinch.com): find a Verified source, set up a monitor, review what changed, export the evidence behind any value, and deliver changes to your own system by signed webhook.
 
-The plugin bundles the SourceFinch MCP server (`https://sourcefinch.com/mcp`, OAuth) and adds:
+The plugin bundles the SourceFinch MCP server with OAuth sign-in and adds:
 
 | Skill / command | What it does |
 |---|---|
@@ -13,6 +13,6 @@ The plugin bundles the SourceFinch MCP server (`https://sourcefinch.com/mcp`, OA
 | `setup-delivery` | Signed webhook destinations, tests and delivery receipts |
 | `/sourcefinch:status` | Plan, usage and the health of your sources |
 
-You need a SourceFinch account: sign up free at https://sourcefinch.com/signup (new workspaces get 14 days of Pro, no card). On first use, run `/mcp`, choose **sourcefinch** and sign in.
+You need a SourceFinch account: [sign up free](https://sourcefinch.com/signup) (new workspaces get 14 days of Pro, no card). Sign in to SourceFinch in Claude’s connector settings.
 
-SourceFinch respects robots.txt and never bypasses logins, paywalls or bot challenges. See https://sourcefinch.com/terms and https://sourcefinch.com/privacy.
+SourceFinch respects site crawling rules and never bypasses logins, paywalls or bot challenges. See the [terms](https://sourcefinch.com/terms) and [privacy policy](https://sourcefinch.com/privacy).

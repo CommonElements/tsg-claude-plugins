@@ -3,7 +3,7 @@
   "displayName": "SourceFinch",
   "version": "0.3.0",
   "description": "Monitor public web sources with SourceFinch: find a Verified source, set up a monitor, review what changed, export the evidence and deliver changes by webhook.",
-  "author": { "name": "The Schoeller Group LLC", "email": "hello@sourcefinch.com", "url": "https://sourcefinch.com" },
+  "author": { "name": "The Schoeller Group LLC" },
   "homepage": "https://sourcefinch.com/docs/claude-code",
   "repository": "https://github.com/CommonElements/tsg-claude-plugins",
   "license": "MIT",
