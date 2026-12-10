@@ -7,6 +7,7 @@ The plugin bundles the SourceFinch MCP server (`https://sourcefinch.com/mcp`, OA
 | Skill / command | What it does |
 |---|---|
 | `monitor-source` | Catalog → rights check → monitor → baseline → schedule |
+| `plan-monitoring` | Estimates recurring check volume against the workspace’s actual plan and trial limits |
 | `review-changes` | Explains what changed since the last run or over a period |
 | `export-evidence` | CSV/JSON exports, captured evidence, signed manifests and WACZ bundles |
 | `setup-delivery` | Signed webhook destinations, tests and delivery receipts |
