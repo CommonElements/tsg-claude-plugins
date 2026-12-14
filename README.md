@@ -6,7 +6,7 @@ A Claude Code plugin marketplace for The Schoeller Group's products.
 |---|---|---|
 | [`sourcefinch`](plugins/sourcefinch) | [SourceFinch](https://sourcefinch.com): monitoring of public web sources with evidence | The SourceFinch MCP server plus skills to monitor a source, review changes, export evidence and set up webhook delivery |
 | [`parhard`](plugins/parhard) | [ParHard](https://parhard.com): golf courses and your own rounds | The ParHard MCP server plus skills to find a course, plan a trip, find courses near you and read your own stats (Plus) |
-| [`voydar`](plugins/voydar) | [Voydar](https://www.voydar.com): maritime intelligence | The Voydar MCP server plus skills to track a vessel, brief on a port, look up a company fleet and screen for sanctions |
+| [`voydar`](plugins/voydar) | [Voydar](https://www.voydar.com): maritime intelligence | The Voydar MCP server plus skills to track a vessel, brief on a port, look up and screen a company fleet, screen for sanctions and recent changes, read trade and freight data, and manage your follows |
 
 ## Install
 
@@ -23,7 +23,7 @@ Or from inside Claude Code: `/plugin install voydar --marketplace CommonElements
 Then run `/mcp`, choose the server, and sign in (OAuth). To receive new versions automatically, open `/plugin` → **Marketplaces** → `tsg-plugins` and turn on auto-update. Otherwise run `claude plugin update <name>@tsg-plugins`.
 
 Notes:
-- **Voydar** works with a free account, and new accounts get 14 days of Pro, no card. Tool calls use your plan's credits.
+- **Voydar**: some tools need you to sign in with a Voydar account; your own follows and alerts always do. Tool calls use your plan's API credits (plans: https://www.voydar.com/pricing).
 - **SourceFinch** works with a free account (https://sourcefinch.com/signup), and new workspaces get 14 days of Pro, no card. Runs count against your plan.
 
 ## Releasing (maintainers)

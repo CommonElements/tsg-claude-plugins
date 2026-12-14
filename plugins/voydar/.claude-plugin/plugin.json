@@ -1,8 +1,8 @@
 {
   "name": "voydar",
   "displayName": "Voydar",
-  "version": "0.1.1",
-  "description": "Maritime intelligence in Claude Code: vessel profiles and tracks, port calls and arrivals, company fleets and ownership, and sanctions screening, each with its sources, through the Voydar MCP server.",
+  "version": "0.2.0",
+  "description": "Maritime intelligence in Claude Code: where a ship is and where it has been, port activity, company fleets, sanctions screening and changes, trade and freight statistics, and your own follows and alerts, each with its sources, through the Voydar MCP server.",
   "author": {
     "name": "The Schoeller Group LLC",
     "url": "https://www.voydar.com"
